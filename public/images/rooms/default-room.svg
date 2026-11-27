@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="roombg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#roombg)"/>
+  <rect x="70" y="60" width="280" height="200" rx="10" fill="#bae6fd" stroke="#94a3b8" stroke-width="8"/>
+  <rect x="440" y="80" width="260" height="150" rx="8" fill="#0f766e" opacity="0.15"/>
+  <rect x="170" y="270" width="460" height="150" rx="16" fill="#0f766e"/>
+  <rect x="190" y="250" width="420" height="60" rx="14" fill="#ffffff"/>
+  <rect x="220" y="262" width="160" height="45" rx="10" fill="#cbd5e1"/>
+  <rect x="420" y="262" width="160" height="45" rx="10" fill="#cbd5e1"/>
+  <rect x="170" y="310" width="460" height="80" rx="10" fill="#14b8a6"/>
+  <rect x="85" y="315" width="60" height="90" rx="8" fill="#334155"/>
+  <rect x="655" y="315" width="60" height="90" rx="8" fill="#334155"/>
+</svg>

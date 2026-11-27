@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="desert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="65%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#desert)"/>
+  <circle cx="620" cy="110" r="52" fill="#fef3c7"/>
+  <polygon points="100,360 270,150 440,360" fill="#b45309"/>
+  <polygon points="270,150 440,360 320,360" fill="#92400e"/>
+  <polygon points="360,360 510,190 660,360" fill="#d97706"/>
+  <polygon points="510,190 660,360 560,360" fill="#b45309"/>
+  <path d="M0 360 Q250 340 500 365 T800 355 L800 500 L0 500 Z" fill="#f59e0b"/>
+</svg>
